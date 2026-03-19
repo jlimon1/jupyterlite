@@ -1,0 +1,29 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-03-19T20:05:48.388375Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-03-19T20:03:48.957725Z",
+      "mimetype": null,
+      "name": "compensation_analysis.ipynb",
+      "path": "compensation_analysis.ipynb",
+      "size": 398508,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-03-19T20:05:48.388375Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-03-19T20:05:48.389376Z",
+  "mimetype": null,
+  "name": "",
+  "path": "",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}
